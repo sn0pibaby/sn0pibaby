@@ -6,7 +6,7 @@
 <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/soojun.jpg" width="500">
+  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/soojun.jpg" width="600">
 </p>
 <p align="center">
   <img src="./sbin.jpg" width="30" />
@@ -23,5 +23,17 @@
 ⠈⠷⣤⣤⡼⣆⡘⠋⢀⡼⠁⠘⣧⡀⠛⢂⣼⢧⣤⣤⠾⠁
 <p align="center">
 ______________________________
+ <p align="center">
+  <picture>
+    <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/miu.gif?raw=true" width="500" />
+  </picture>
+</p>
 <p align="center">
 ִׄ˚ •  ࣪˖ ⭑ ⠀>⩊< ₊ ⭒ *ೃ༄
+<p align="center">
+  <picture>
+    <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/drunksb.gif?raw=true" width="300" />
+  </picture>
+</p>
+<p align="center">
+______________________________

@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/txt.gif?raw=true" width="300" />
+    <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/txt.gif?raw=true" width="500" />
   </picture>
 </p>
 <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">

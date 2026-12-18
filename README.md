@@ -1,7 +1,9 @@
-<p align="center"> 
-  
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
+  <picture>
+    <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/txt.gif?raw=true" width="300" />
+  </picture>
+</p>
+<img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/soojun.jpg" width="500">

@@ -46,7 +46,7 @@ _______________𝜗𝜚_______________
 <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/ble.jpg" width="800">
+  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/yeonjun9.jpg" width="700">
 </p>
 <p align="center">
 _______________𝜗𝜚_______________

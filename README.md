@@ -42,10 +42,14 @@
 ⠈⠷⣤⣤⡼⣆⡘⠋⢀⡼⠁⠘⣧⡀⠛⢂⣼⢧⣤⣤⠾⠁
 <p align="center">
 _______________𝜗𝜚_______________
-
 </p>
 <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/animated-text.svg">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/ble.jpg" width="800">
+</p>
+<p align="center">
+_______________𝜗𝜚_______________
 <p align="center">
   <picture>
     <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/drunksb.gif?raw=true" width="300" />

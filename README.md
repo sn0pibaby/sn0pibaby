@@ -3,7 +3,7 @@
     <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/txt.gif?raw=true" width="450" />
   </picture>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/soojun.jpg" width="600">
+  <img src="https://raw.githubusercontent.com/sn0pibaby/sn0pibaby/main/soojun.jpg" width="500">
 </p>
 <p align="center">
   <img src="./sbin.jpg" width="30" />
